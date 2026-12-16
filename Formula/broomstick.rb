@@ -3,11 +3,11 @@ class Broomstick < Formula
   homepage "https://github.com/TimMikeladze/broomstick"
 
   if Homebrew::SimulateSystem.current_arch == :arm
-    url "https://github.com/TimMikeladze/broomstick/releases/download/v0.4.3/broomstick-v0.4.3-macos-arm64.tar.gz"
-    sha256 "0dbfb84c58a245caa2c6b6be214fb7f6ffae9587a1acf5e3391848f572852e0c"
+    url "https://github.com/TimMikeladze/broomstick/releases/download/v0.4.4/broomstick-v0.4.4-macos-arm64.tar.gz"
+    sha256 "09094ced8c688eeaef33e6ef45c537602a78b8d1ba07625c0c62ca06f48e4321"
   else
-    url "https://github.com/TimMikeladze/broomstick/releases/download/v0.4.3/broomstick-v0.4.3-macos-x86_64.tar.gz"
-    sha256 "a591c64b1b0282ae7cd0f7ac49c32dd95f887ebd95ef1402cde4a22fdcb59cdf"
+    url "https://github.com/TimMikeladze/broomstick/releases/download/v0.4.4/broomstick-v0.4.4-macos-x86_64.tar.gz"
+    sha256 "d837f030fb0a95ee0bc0047cf0e76290e9c073f03800294407caa9f9b5ec8044"
   end
 
   depends_on macos: :ventura
