@@ -1,6 +1,7 @@
 class Broomstick < Formula
   desc "Inspect disk usage and preview cleanup on macOS"
   homepage "https://github.com/TimMikeladze/broomstick"
+  license "MIT"
 
   if Homebrew::SimulateSystem.current_arch == :arm
     url "https://github.com/TimMikeladze/broomstick/releases/download/v0.4.9/broomstick-v0.4.9-macos-arm64.tar.gz"
